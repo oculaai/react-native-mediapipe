@@ -3,7 +3,7 @@ import type {
   CameraDevice,
   Orientation,
   ReadonlyFrameProcessor,
-} from "react-native-vision-camera";
+} from "@equinoxventures/react-native-vision-science-camera";
 
 export type Dims = { width: number; height: number };
 export type Point = { x: number; y: number };

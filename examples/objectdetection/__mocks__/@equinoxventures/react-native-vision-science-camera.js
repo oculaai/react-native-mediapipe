@@ -1,4 +1,4 @@
-// __mocks__/react-native-vision-camera.js
+// __mocks__/@equinoxventures/react-native-vision-science-camera.js
 
 export default {
   // Mock any functions or properties you use from the vision camera here

@@ -14,7 +14,7 @@ import {
 import {
   useCameraPermission,
   type CameraPosition,
-} from "react-native-vision-camera";
+} from "@equinoxventures/react-native-vision-science-camera";
 import type { RootTabParamList } from "./navigation";
 import type { BottomTabScreenProps } from "@react-navigation/bottom-tabs";
 import { useSettings } from "./app-settings";

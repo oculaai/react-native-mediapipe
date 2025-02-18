@@ -17,13 +17,13 @@ To integrate React Native MediaPipe into your project, follow these simple steps
 
 #### Using npm
 ```bash
-npm install react-native-mediapipe react-native-vision-camera react-native-worklets-core
+npm install react-native-mediapipe @equinoxventures/react-native-vision-science-camera react-native-worklets-core
 ```
 
 #### Using yarn
 
 ```bash
-yarn add react-native-mediapipe react-native-vision-camera react-native-worklets-core
+yarn add react-native-mediapipe @equinoxventures/react-native-vision-science-camera react-native-worklets-core
 ```
 4. **Configuring Babel:** Navigate to the 'babel.config.js' file and add:
 

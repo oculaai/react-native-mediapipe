@@ -5,7 +5,7 @@ import {
   useCameraDevice,
   type CameraPosition,
   type CameraProps,
-} from "react-native-vision-camera";
+} from "@equinoxventures/react-native-vision-science-camera";
 import type { MediaPipeSolution } from "./types";
 
 export type MediapipeCameraProps = {

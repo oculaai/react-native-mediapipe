@@ -11,7 +11,7 @@ import {
   useFrameProcessor,
   type CameraDevice,
   type Orientation,
-} from "react-native-vision-camera";
+} from "@equinoxventures/react-native-vision-science-camera";
 import {
   Delegate,
   type MediaPipeSolution,

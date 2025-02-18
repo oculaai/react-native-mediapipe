@@ -10,7 +10,7 @@ bundle install
 cd ios
 pod install
 cd ..
-yarn add react-native-vision-camera react-native-worklets-core
+yarn add @equinoxventures/react-native-vision-science-camera react-native-worklets-core
 yarn add -D babel-plugin-module-resolver
 cd ios && pod install
 

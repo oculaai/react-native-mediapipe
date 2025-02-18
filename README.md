@@ -18,11 +18,11 @@ A React Native Camera and Player for MediaPipe applications.
 
 1) Install react-native-mediapipe from npm:
 ```sh
-npm install react-native-mediapipe react-native-vision-camera react-native-worklets-core
+npm install react-native-mediapipe @equinoxventures/react-native-vision-science-camera react-native-worklets-core
 ```
 or Install react-native-mediapipe from yarn:
 ```sh
-yarn add  react-native-mediapipe react-native-vision-camera react-native-worklets-core
+yarn add react-native-mediapipe @equinoxventures/react-native-vision-science-camera react-native-worklets-core
 ```
 
 ```js

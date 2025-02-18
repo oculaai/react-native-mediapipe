@@ -69,7 +69,7 @@ An object containing the following properties:
 ```typescript
 import React from 'react';
 import { usePoseDetection } from 'path/to/poseDetection';
-import { Camera } from 'react-native-vision-camera';
+import { Camera } from '@equinoxventures/react-native-vision-science-camera';
 
 const PoseDetectionComponent = () => {
   const callbacks = {

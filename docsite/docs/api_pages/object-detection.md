@@ -29,7 +29,7 @@ npx react-native init rnmpdemo
 3. **Install React Native MediaPipe:** Run the following command to install React Native MediaPipe and its dependencies:
 
 ```
-yarn add react-native-mediapipe react-native-vision-camera react-native-worklets-core
+yarn add react-native-mediapipe @equinoxventures/react-native-vision-science-camera react-native-worklets-core
 ```
 
     If correctly you should see a **react-native-mediapipe** dropdown inside **node_modules** 
@@ -189,7 +189,7 @@ import {
  RunningMode,
  useObjectDetection,
 } from 'react-native-mediapipe';
-import {useCameraPermission} from 'react-native-vision-camera';
+import {useCameraPermission} from '@equinoxventures/react-native-vision-science-camera';
 
 
 function App(): React.JSX.Element {
